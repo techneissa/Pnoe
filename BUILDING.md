@@ -45,7 +45,7 @@ Local builds do not include iCloud dictionary sync. Ad-hoc builds may require ma
 
 ## Signing with the project team
 
-`make build`, `make dev` and Debug builds in Xcode sign with the project's development team (`6CTUQH4ST8`, a free Personal Team) and `Pnoe.debug.entitlements`. A free team cannot sign iCloud/CloudKit entitlements, so these builds do not use `Pnoe.entitlements`, which keeps the iCloud container for dictionary sync until that is enabled. Debug builds never connect to CloudKit.
+`make build`, `make dev` and Debug builds in Xcode sign with the project's development team (`AK92LHTH2D`) and `Pnoe.debug.entitlements`. These builds do not use `Pnoe.entitlements`, which keeps the iCloud container for dictionary sync until that is enabled. Debug builds never connect to CloudKit.
 
 Signing needs a provisioning profile for the team on your Mac. If `make build` stops with "No profiles for 'com.techneissa.Pnoe.dev' were found", open `Pnoe.xcodeproj` in Xcode once with the team signed in under Settings > Accounts and build there, or pass `-allowProvisioningUpdates` to `xcodebuild`. If you are not the maintainer, use `make local`.
 
